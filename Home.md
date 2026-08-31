@@ -2,8 +2,9 @@
 
 Entrega do **Hackathon Jovens Talentos AI Builder 2026 · Seazone**. Análise de dados reais do mercado de short-stay (Airbnb) e de venda (VivaReal) de Itapema (SC) para decidir **onde e no que investir** — construída com IA (Claude) como ferramenta de trabalho, não como gerador de respostas prontas.
  
+
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/3e359f53-8003-43f5-85e0-de2161377188" width="800" alt="Dashboard Seazone" />
+  <img src="https://github.com/user-attachments/assets/9fc65dd0-7de2-4b7e-b721-a0634371d1d3" width="800" alt="Dashboard Seazone" />
 </div>
 
 ## Recomendação em uma linha
